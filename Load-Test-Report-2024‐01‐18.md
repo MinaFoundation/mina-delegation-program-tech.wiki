@@ -1,6 +1,9 @@
 # Load Test Report 2024-01-18
 
 This load test is performed to verify the fix in S3Save of uptime-service-backend.
+Fix provided in:
+ - PR MinaProtocol: https://github.com/MinaProtocol/mina/pull/14918
+ - PR Uptime-Service-Backend: https://github.com/MinaFoundation/uptime-service-backend/pull/35
 
 **Specs**: Linux (PopOS 22.04), 64GB RAM, CPU: 13th Gen Intel i9-13900HX (32) @ 5.200GHz
 
