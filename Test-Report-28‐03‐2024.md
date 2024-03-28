@@ -1,6 +1,6 @@
 # Full E2E Test
 
-### Status: :hourglass: 
+### Status: :heavy_check_mark:  
 
 | date | Mina daemon | uptime-service-backend | uptime-service-validation | stateless-verification-tool / submission-updater | E2E Test Result | Notes | 
 |-|-|-|-|-|-|-|
