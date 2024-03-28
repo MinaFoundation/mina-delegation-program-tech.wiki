@@ -1,2 +1,2 @@
- - [Test Rrport 28-03-2024](https://github.com/MinaFoundation/mina-delegation-program-tech/wiki/Test-Report-28%E2%80%9003%E2%80%902024)
+ - [Test Report 28-03-2024](https://github.com/MinaFoundation/mina-delegation-program-tech/wiki/Test-Report-28%E2%80%9003%E2%80%902024)
  - [Historic Test Reports](https://github.com/MinaFoundation/mina-delegation-program-tech/wiki/Historic-Test-Reports)
