@@ -8,8 +8,13 @@
 
 # Load Test
 
-Test parameters:
+### Test parameters:
  - users: 100, behaviour: submit request between 1-5 seconds
  - duration: 1h
- - submissions total:
- - submissions validated:
+
+### Submissions:
+ - submissions total: 9451
+ - submissions validated: 9451
+
+### Report: 
+https://minafoundation.github.io/mina-delegation-program-tech/load_test/results/2024-03-28/report_1.html
