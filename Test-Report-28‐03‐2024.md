@@ -10,7 +10,7 @@
 
 ### Status: :hourglass: 
 
-_preparation in progress_
+_in progress_
 
 # Load Test
 
