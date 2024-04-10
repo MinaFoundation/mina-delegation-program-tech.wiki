@@ -8,9 +8,9 @@
 
 # Long E2E Test
 
-### Status: :hourglass: 
+### Status: :heavy_check_mark: 
 
-_in progress_
+Test passed after fixing scores in https://github.com/MinaFoundation/uptime-service-validation/pull/46.
 
 # Load Test
 
