@@ -4,6 +4,7 @@
 
 | date | Mina daemon | uptime-service-backend | uptime-service-validation | stateless-verification-tool / submission-updater | E2E Test Result | Notes | 
 |-|-|-|-|-|-|-|
+|2024-04-10| [2.0.0berkeley_rc1](https://github.com/MinaProtocol/mina/releases/tag/2.0.0berkeley_rc1) | [2.0.0rc7](https://github.com/MinaFoundation/uptime-service-backend/releases/tag/2.0.0rc7) |[2.0.0rc3](https://github.com/MinaFoundation/uptime-service-validation/releases/tag/2.0.0rc3)|[2.0.0rc2](https://github.com/MinaFoundation/submission-updater/releases/tag/2.0.0rc2) | [PASSED](https://github.com/MinaFoundation/mina-delegation-program-tech/actions/runs/8630884328) | validations run with full check |
 |2024-03-28| [2.0.0berkeley_rc1](https://github.com/MinaProtocol/mina/releases/tag/2.0.0berkeley_rc1) | [2.0.0rc7](https://github.com/MinaFoundation/uptime-service-backend/releases/tag/2.0.0rc7) |[2.0.0rc2](https://github.com/MinaFoundation/uptime-service-validation/releases/tag/2.0.0rc2)|[2.0.0rc1](https://github.com/MinaFoundation/submission-updater/releases/tag/2.0.0rc1) | [PASSED](https://github.com/MinaFoundation/mina-delegation-program-tech/actions/runs/8469313774) | validations run with full check |
 
 # Long E2E Test
