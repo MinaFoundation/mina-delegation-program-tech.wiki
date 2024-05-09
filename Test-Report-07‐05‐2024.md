@@ -15,6 +15,10 @@
 
 ### Status: :heavy_check_mark: 
 
+| date | Submissions | uptime-service-backend | uptime-service-validation | stateless-verification-tool / submission-updater | Delegation Leaderboard | Notes | 
+|-|-|-|-|-|-|-|
+|2024-05-09| [rc1_qanet](https://github.com/MinaFoundation/mina-delegation-program-tech/tree/main/load_test/payload/rc1_qanet) | [2.0.0rc8](https://github.com/MinaFoundation/uptime-service-backend/releases/tag/2.0.0rc8) |[2.0.0rc5](https://github.com/MinaFoundation/uptime-service-validation/releases/tag/2.0.0rc5)|[2.0.0rc3](https://github.com/MinaFoundation/submission-updater/releases/tag/2.0.0rc3) | [2.0.0rc2](https://github.com/MinaFoundation/delegation-program-leaderboard/releases/tag/2.0.0rc2) | validations run with full check and PostgreSQL as submission storage |
+
 ### Test parameters:
  - users: 150, behaviour: submit request between 1-5 seconds
  - duration: 1h
