@@ -13,4 +13,15 @@
 
 # Load Test
 
-### Status: :hourglass_flowing_sand:
+### Status: :heavy_check_mark: 
+
+### Test parameters:
+ - users: 150, behaviour: submit request between 1-5 seconds
+ - duration: 1h
+
+### Submissions:
+ - submissions total: 12255
+ - submissions validated: 12255
+
+### Report: 
+https://minafoundation.github.io/mina-delegation-program-tech/load_test/results/2024-05-07/report_1.html
