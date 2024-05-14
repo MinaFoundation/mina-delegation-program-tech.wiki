@@ -9,7 +9,7 @@
 
 # Long E2E Test
 
-### Status: :hourglass_flowing_sand: 
+### Status: :heavy_check_mark: 
 
 # Load Test
 
