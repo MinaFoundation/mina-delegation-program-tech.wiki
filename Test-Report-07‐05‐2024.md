@@ -30,3 +30,13 @@
 
 ### Report: 
 https://minafoundation.github.io/mina-delegation-program-tech/load_test/results/2024-05-07/report_1.html
+
+# Migration and Launch Procedure
+
+### Status: :heavy_check_mark: 
+
+Procedure: https://www.notion.so/minafoundation/Delegation-Program-Migration-Launch-7d5fd7b34bc6464e86c915c68a0dc44e
+
+| date | Submissions | uptime-service-backend | uptime-service-validation | stateless-verification-tool / submission-updater | Delegation Leaderboard | Submission Report | Notes | 
+|-|-|-|-|-|-|-|-|
+|2024-05-23| [rc1_qanet](https://github.com/MinaFoundation/mina-delegation-program-tech/tree/main/load_test/payload/rc1_qanet) | [2.0.0rc8](https://github.com/MinaFoundation/uptime-service-backend/releases/tag/2.0.0rc8) |[2.0.0rc5](https://github.com/MinaFoundation/uptime-service-validation/releases/tag/2.0.0rc5)|[2.0.0rc3](https://github.com/MinaFoundation/submission-updater/releases/tag/2.0.0rc3) | [2.0.0rc2](https://github.com/MinaFoundation/delegation-program-leaderboard/releases/tag/2.0.0rc2) |[2.0.0rc3](https://github.com/MinaFoundation/submission-updater/releases/tag/2.0.0rc3)| Procedure executed end to end with success. New system launched and some load run against it. Leaderboard and submission-report results as expected. |
